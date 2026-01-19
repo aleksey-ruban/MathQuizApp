@@ -9,14 +9,14 @@ import SwiftUI
 
 struct ProfileView: View {
     
-    @AppStorage("theme_correct_arithmetic") private var correctArithmetic = 0
-    @AppStorage("theme_total_arithmetic") private var totalArithmetic = 0
-    @AppStorage("theme_correct_equations") private var correctEquations = 0
-    @AppStorage("theme_total_equations") private var totalEquations = 0
-    @AppStorage("theme_correct_fractions") private var correctFractions = 0
-    @AppStorage("theme_total_fractions") private var totalFractions = 0
-    @AppStorage("theme_correct_geometry") private var correctGeometry = 0
-    @AppStorage("theme_total_geometry") private var totalGeometry = 0
+    @AppStorage("correct_arithmetic") private var correctArithmetic = 0
+    @AppStorage("total_arithmetic") private var totalArithmetic = 0
+    @AppStorage("correct_equations") private var correctEquations = 0
+    @AppStorage("total_equations") private var totalEquations = 0
+    @AppStorage("correct_fractions") private var correctFractions = 0
+    @AppStorage("total_fractions") private var totalFractions = 0
+    @AppStorage("correct_geometry") private var correctGeometry = 0
+    @AppStorage("total_geometry") private var totalGeometry = 0
     
     var body: some View {
         NavigationStack {

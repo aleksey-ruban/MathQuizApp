@@ -11,6 +11,16 @@
 - Сохранение результатов пользователя
 - Страница со статистикой и историей ответов
 
+<p align="center">
+  <img src="Demo/main_screen.png" width="320">
+  <img src="Demo/check_button.png" width="320">
+</p>
+
+<p align="center">
+  <img src="Demo/correct_answer.png" width="320">
+  <img src="Demo/profile_statistic.png" width="320">
+</p>
+
 ### 🛠 Технологии:
 - **Язык:** Swift  
 - **Фреймворк:** SwiftUI  
